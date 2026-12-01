@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:46:26.950002Z",
+  "updatedAt": "2026-12-01T08:43:00.703249Z",
   "games": [
     {
       "id": "401872656",
@@ -2144,10 +2144,10 @@
       "week": 12,
       "home": "TB",
       "away": "CAR",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "CAR",
+      "complete": true,
+      "homeScore": 20,
+      "awayScore": 38
     },
     {
       "id": "401873096",
