@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:31:38.801303Z",
+  "updatedAt": "2026-12-02T08:44:52.325495Z",
   "games": [
     {
       "id": "401872656",
@@ -2426,24 +2426,24 @@
       "awayScore": 0
     },
     {
-      "id": "401873118",
-      "date": "2026-12-13T21:05Z",
+      "id": "401873119",
+      "date": "2026-12-13T18:00Z",
       "stage": "regular",
       "week": 14,
-      "home": "LV",
-      "away": "LAC",
+      "home": "CIN",
+      "away": "KC",
       "winner": null,
       "complete": false,
       "homeScore": 0,
       "awayScore": 0
     },
     {
-      "id": "401873119",
-      "date": "2026-12-13T21:25Z",
+      "id": "401873118",
+      "date": "2026-12-13T21:05Z",
       "stage": "regular",
       "week": 14,
-      "home": "CIN",
-      "away": "KC",
+      "home": "LV",
+      "away": "LAC",
       "winner": null,
       "complete": false,
       "homeScore": 0,
