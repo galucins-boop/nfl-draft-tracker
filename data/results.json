@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:19:28.073184Z",
+  "updatedAt": "2026-12-15T08:13:53.066323Z",
   "games": [
     {
       "id": "401872656",
@@ -2492,10 +2492,10 @@
       "week": 14,
       "home": "JAX",
       "away": "PIT",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "JAX",
+      "complete": true,
+      "homeScore": 27,
+      "awayScore": 9
     },
     {
       "id": "401873124",
@@ -2738,20 +2738,8 @@
       "awayScore": 0
     },
     {
-      "id": "401873144",
-      "date": "2026-12-27T05:00Z",
-      "stage": "regular",
-      "week": 16,
-      "home": "PIT",
-      "away": "CAR",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
-    },
-    {
       "id": "401873145",
-      "date": "2026-12-27T05:00Z",
+      "date": "2026-12-26T21:30Z",
       "stage": "regular",
       "week": 16,
       "home": "IND",
@@ -2762,24 +2750,36 @@
       "awayScore": 0
     },
     {
-      "id": "401873146",
-      "date": "2026-12-27T05:00Z",
+      "id": "401873147",
+      "date": "2026-12-27T01:00Z",
       "stage": "regular",
       "week": 16,
-      "home": "ATL",
-      "away": "TB",
+      "home": "MIN",
+      "away": "WAS",
       "winner": null,
       "complete": false,
       "homeScore": 0,
       "awayScore": 0
     },
     {
-      "id": "401873147",
-      "date": "2026-12-27T05:00Z",
+      "id": "401873144",
+      "date": "2026-12-27T18:00Z",
       "stage": "regular",
       "week": 16,
-      "home": "MIN",
-      "away": "WAS",
+      "home": "PIT",
+      "away": "CAR",
+      "winner": null,
+      "complete": false,
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "401873146",
+      "date": "2026-12-27T18:00Z",
+      "stage": "regular",
+      "week": 16,
+      "home": "ATL",
+      "away": "TB",
       "winner": null,
       "complete": false,
       "homeScore": 0,
