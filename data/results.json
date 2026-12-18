@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:20:39.983234Z",
+  "updatedAt": "2026-12-18T07:19:45.885724Z",
   "games": [
     {
       "id": "401872656",
@@ -2504,10 +2504,10 @@
       "week": 15,
       "home": "LAC",
       "away": "SF",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "SF",
+      "complete": true,
+      "homeScore": 21,
+      "awayScore": 31
     },
     {
       "id": "401873125",
