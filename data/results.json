@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:11:53.943810Z",
+  "updatedAt": "2026-12-20T12:23:26.403889Z",
   "games": [
     {
       "id": "401872656",
@@ -2516,10 +2516,10 @@
       "week": 15,
       "home": "PHI",
       "away": "SEA",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "SEA",
+      "complete": true,
+      "homeScore": 17,
+      "awayScore": 25
     },
     {
       "id": "401873126",
@@ -2528,10 +2528,10 @@
       "week": 15,
       "home": "BUF",
       "away": "CHI",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "BUF",
+      "complete": true,
+      "homeScore": 34,
+      "awayScore": 28
     },
     {
       "id": "401873127",
