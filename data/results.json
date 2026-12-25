@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:56:05.977234Z",
+  "updatedAt": "2026-12-25T13:52:33.130352Z",
   "games": [
     {
       "id": "401872656",
@@ -2696,10 +2696,10 @@
       "week": 16,
       "home": "PHI",
       "away": "HOU",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "HOU",
+      "complete": true,
+      "homeScore": 13,
+      "awayScore": 17
     },
     {
       "id": "401873141",
