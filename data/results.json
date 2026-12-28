@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:08:00.924781Z",
+  "updatedAt": "2026-12-28T16:44:40.493880Z",
   "games": [
     {
       "id": "401872656",
@@ -2768,10 +2768,10 @@
       "week": 16,
       "home": "PIT",
       "away": "CAR",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "CAR",
+      "complete": true,
+      "homeScore": 6,
+      "awayScore": 16
     },
     {
       "id": "401873146",
@@ -2780,10 +2780,10 @@
       "week": 16,
       "home": "ATL",
       "away": "TB",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "TB",
+      "complete": true,
+      "homeScore": 9,
+      "awayScore": 26
     },
     {
       "id": "401873148",
@@ -2792,10 +2792,10 @@
       "week": 16,
       "home": "NO",
       "away": "ARI",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "NO",
+      "complete": true,
+      "homeScore": 41,
+      "awayScore": 16
     },
     {
       "id": "401873149",
@@ -2804,10 +2804,10 @@
       "week": 16,
       "home": "BAL",
       "away": "CLE",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "BAL",
+      "complete": true,
+      "homeScore": 23,
+      "awayScore": 20
     },
     {
       "id": "401873150",
@@ -2816,10 +2816,10 @@
       "week": 16,
       "home": "MIA",
       "away": "LAC",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "LAC",
+      "complete": true,
+      "homeScore": 20,
+      "awayScore": 22
     },
     {
       "id": "401873151",
@@ -2828,9 +2828,9 @@
       "week": 16,
       "home": "NYJ",
       "away": "NE",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
+      "winner": "NYJ",
+      "complete": true,
+      "homeScore": 34,
       "awayScore": 0
     },
     {
@@ -2840,10 +2840,10 @@
       "week": 16,
       "home": "LV",
       "away": "TEN",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "LV",
+      "complete": true,
+      "homeScore": 16,
+      "awayScore": 10
     },
     {
       "id": "401873153",
@@ -2852,10 +2852,10 @@
       "week": 16,
       "home": "KC",
       "away": "SF",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "KC",
+      "complete": true,
+      "homeScore": 20,
+      "awayScore": 9
     },
     {
       "id": "401873154",
@@ -2864,10 +2864,10 @@
       "week": 16,
       "home": "DAL",
       "away": "JAX",
-      "winner": null,
-      "complete": false,
-      "homeScore": 0,
-      "awayScore": 0
+      "winner": "JAX",
+      "complete": true,
+      "homeScore": 24,
+      "awayScore": 30
     },
     {
       "id": "401873155",
